@@ -1,6 +1,6 @@
 cask "inkling-nightly" do
   version "0.2.0"
-  sha256 "c1adee9a3971215c772ce9ff737abb2790fe0830379a39e7f0934342c7db46bf"
+  sha256 "33ddee7b7d52552984f7fd9c625351ee685ece236d43c686312abcfd14bf23c7"
 
   url "https://dl.getinkling.dev/v0.2.0/Inkling-0.2.0-macos-aarch64.dmg"
   name "Inkling Nightly"
