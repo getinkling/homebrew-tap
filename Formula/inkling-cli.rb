@@ -7,14 +7,14 @@ class InklingCli < Formula
   on_macos do
     on_arm do
       url "https://dl.getinkling.dev/v0.2.0/inkling-0.2.0-macos-aarch64.tar.gz"
-      sha256 "7fcf30e36c8aae2ede13a74076ae67e874a326a934c5365c7348948cd6ffd069"
+      sha256 "85d8b6ecc6766330d446002fa5e982ed69068af56bcd030232bcbb5f6eb1e951"
     end
   end
 
   on_linux do
     on_intel do
       url "https://dl.getinkling.dev/v0.2.0/inkling-0.2.0-linux-x86_64.tar.gz"
-      sha256 "0818b8bcf1a665dd9989f36e69400ed387b92257b6b2dff28af8bebb8e520057"
+      sha256 "476af55f1b74fca17a81a2d8054b0cb5cb4882a0a811ca1fc29df454d96b4c1a"
     end
   end
 
