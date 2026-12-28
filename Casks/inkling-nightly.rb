@@ -2,15 +2,14 @@ cask "inkling-nightly" do
   version "0.1.1-nightly"
   sha256 :no_check
 
-  url "https://dl.getinkling.dev/nightly/inkling-macos-aarch64.dmg",
-      verified: "dl.getinkling.dev/"
+  url "https://dl.getinkling.dev/nightly/inkling-macos-aarch64.dmg"
   name "Inkling Nightly"
   desc "Beta / nightly build of Inkling — private, local-first visual library and reader"
   homepage "https://getinkling.dev"
 
   conflicts_with cask: "inkling"
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Inkling.app"
 
