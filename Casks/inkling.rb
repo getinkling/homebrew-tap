@@ -1,8 +1,8 @@
 cask "inkling" do
-  version "0.2.1"
-  sha256 "17e0a054d072ea28d39aa44ab3f46fdefd4774ecfc24166dfd5054893fedaa77"
+  version "0.3.0"
+  sha256 "3366265fa22381521333ec4741384eb037af21c309252f8a7720814ef33b5032"
 
-  url "https://dl.getinkling.dev/v0.2.1/Inkling-0.2.1-macos-aarch64.dmg"
+  url "https://dl.getinkling.dev/v0.3.0/Inkling-0.3.0-macos-aarch64.dmg"
   name "Inkling"
   desc "Private, local-first visual library and reader"
   homepage "https://getinkling.dev"

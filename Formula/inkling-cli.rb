@@ -1,20 +1,20 @@
 class InklingCli < Formula
   desc "CLI and local library daemon for Inkling"
   homepage "https://getinkling.dev"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://dl.getinkling.dev/v0.2.1/inkling-0.2.1-macos-aarch64.tar.gz"
-      sha256 "1c92207473ef85727912fd2b80efddc83f8102283fea2994f138156fd0c8f5cd"
+      url "https://dl.getinkling.dev/v0.3.0/inkling-0.3.0-macos-aarch64.tar.gz"
+      sha256 "49101e9000e01e2cf77aa3beb2ba7fa7b8594cb64a5a60fb82b9a9a97f8a796b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://dl.getinkling.dev/v0.2.1/inkling-0.2.1-linux-x86_64.tar.gz"
-      sha256 "50a92df58accd6394fa8d60db0527d52de38e0dee07a232027989f2ba6a1cb2c"
+      url "https://dl.getinkling.dev/v0.3.0/inkling-0.3.0-linux-x86_64.tar.gz"
+      sha256 "388480cd32ef0d45641b2864325b0c97d780a74b2bd65dceadb7dcaf97ffdfe7"
     end
   end
 
